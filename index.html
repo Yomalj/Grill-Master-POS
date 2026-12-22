@@ -11,54 +11,87 @@
 
 </head>
 
-<body class="bg-danger">
+<body class="">
 
+
+
+    <!-- navbar section  -->
     <nav class="navbar md:navbar-expand bg-1 fg-2 ">
         <div class="container-fluid">
-            <a class="navbar-brand d-flex align-items-center flex-grow-0 px-5" href="#">
-                <img src="images/grillmaster-burger-logo.webp" alt="Logo" width="50"
-                    class="d-inline-block align-text-top">
-               GrillMaster - Burger Shop
-            </a>
-            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarText"
-                aria-controls="navbarText" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon" aria-hidden="true"></span>
-            </button>
-            <dialog class="drawer drawer-end" id="navbarText" aria-labelledby="navbarTextLabel">
-                <div class="drawer-header">
-                    <h5 class="drawer-title" id="navbarTextLabel">Menu</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
-                </div>
-                <div class="drawer-body ">
-                    <ul class="nav nav-justified flex-column md:flex-row w-100 gap-1">
-                        <li class="nav-item ">
-                            <a class="py-7 md:py-3 nav-link active text-white w-100 rounded-0  text-center  " href="#">
-                                Dashboard
-                            </a>
-                        </li>
-                        <li class="nav-item ">
-                            <a class="py-7 md:py-3 nav-link  text-white rounded-0 w-100 text-center" href="#">
-                                Customers
-                            </a>
-                        </li>
 
-                        <li class="nav-item ">
-                            <a class="py-7 md:py-3 nav-link  text-white rounded-0 w-100 text-center" href="#">
-                                Products
-                            </a>
-                        </li>
+            <div class="row g-0 align-items-center w-100 md:">
+                <div class="col-9 md:col-3 ">
 
-                        <li class="nav-item ">
-                            <a class="py-7 md:py-3 nav-link text-white rounded-0 w-100 text-center" href="#">
-                                Orders
-                            </a>
-                        </li>
-                    </ul>
+
+                    <a class="navbar-brand d-flex align-items-center flex-grow-0 px-5" href="#">
+                        <img src="images/grillmaster-burger-logo.webp" alt="Logo" width="50"
+                            class="d-inline-block align-text-top">
+                        GrillMaster - Burger Shop
+                    </a>
 
                 </div>
-            </dialog>
+
+
+                <div class="col-3 md:d-none d-flex justify-content-end">
+                    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                        data-bs-target="#navbarText" aria-controls="navbarText" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                    </button>
+                </div>
+                
+                <dialog class="drawer drawer-end" id="navbarText" aria-labelledby="navbarTextLabel">
+                    <div class="drawer-header">
+                        <h5 class="drawer-title" id="navbarTextLabel">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                    </div>
+
+                    <div class="drawer-body">
+
+                         <ul class="nav row g-2 md:g-1 w-100">
+                            <li class="nav-item col-12 md:col-3">
+                                <a class="py-7  md:py-3 nav-link  text-white w-100 rounded-0  text-center  "
+                                    href="#">
+                                    Dashboard
+                                </a>
+                            </li>
+                            <li class="nav-item col-12 md:col-3">
+                                <a class="py-7 md:py-3 nav-link  text-white rounded-0 w-100 text-center" href="#">
+                                    Customers
+                                </a>
+                            </li>
+
+                            <li class="nav-item col-12 md:col-3">
+                                <a class="py-7 md:py-3 nav-link  text-white rounded-0 w-100 text-center" href="#">
+                                    Products
+                                </a>
+                            </li>
+
+                            <li class="nav-item col-12 md:col-3">
+                                <a class="py-7 md:py-3 nav-link text-white rounded-0 w-100 text-center" href="#">
+                                    Orders
+                                </a>
+                            </li>
+                        </ul>
+
+                    </div>
+                </dialog>
+            </div>
+
+
         </div>
     </nav>
+    <!-- navbar section  -->
+
+
+
+
+
+
+
+
+
+
+
 
     <script src="javascript/script.js"></script>
     <script type="module"
