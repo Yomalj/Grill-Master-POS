@@ -1,3 +1,77 @@
+body{
+  background-color: #16100C;
+}
+.nabar-body{
+  background-color: #211813;
+}
 .material-symbols-outlined {
   font-size: 36px;
+}
+.nav-profile-icon-c {
+  width: 42px;
+  height: 42px;
+}
+
+
+
+.nav-component-active {
+  background-color: #78350F;
+}
+.nav-component:hover{
+
+  background-color: #3d1b07;
+}
+
+.create-order-btn {
+  background-color: #B45309;
+  color: #fff;
+}
+
+.sales-card{
+  background-color: #2B201A;
+}
+
+.recent-orders-area{
+background-color: #2B201A;
+
+}
+.recent-orders-area .view-all-btn{
+background-color: #5e4234;
+}
+
+
+
+
+.table-body{
+  background-color: #221914;
+}
+.orders-table-container {
+    background-color: #221914;
+}
+.orders-table {
+    background-color: #221914;
+    border-color: #49382F;
+}
+.orders-table-header {
+    background-color: #33261F ;
+    color: #C7B8AC;
+    border-color: #49382F;
+    box-shadow: none;
+}
+.orders-table-cell {
+    background-color: #221914;
+    color: #FAF3EB;
+    border-color: #49382F;
+    box-shadow: none;
+}
+
+
+.quick-action-area{
+  background-color: #2B201A;
+}
+.quick-action-area .quick-action{
+  background-color: #362821;
+} 
+.quick-action-area .quick-action:hover{
+  background-color: #44332A;
 }
