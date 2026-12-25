@@ -1,7 +1,4 @@
 
-/* =========================================
-   MAIN PAGE
-========================================= */
 
 body {
     background-color: #16100C;
@@ -12,7 +9,7 @@ body {
 
 
 
-.nabar-body {
+.navbar-body {
     background-color: #211813;
 }
 
@@ -39,10 +36,9 @@ body {
 
 
 
-
 .create-order-btn {
     background-color: #B45309;
-    color: #fff;
+    color: #ffffff;
 }
 
 .sales-card {
@@ -55,17 +51,17 @@ body {
 
 
 
-.table-area,
-.customer-panel {
+.management-panel,
+.table-area {
     background-color: #2B201A;
-}
-.customer-panel{
-  top: 10%;
+    color: #FAF3EB;
 }
 
 .table-area .view-all-btn {
-    background-color: #5e4234;
+    background-color: #5E4234;
 }
+
+
 
 
 
@@ -117,6 +113,7 @@ body {
 
 
 
+
 .quick-action-area {
     background-color: #2B201A;
 }
@@ -135,22 +132,24 @@ body {
 
 
 
-.customer-action-button {
+
+.management-tab-button {
     background-color: #362821;
     color: #FAF3EB;
     border: 1px solid #49382F;
 }
 
-.customer-action-tabs .customer-action-button.active {
+.management-tabs .management-tab-button:hover {
+    background-color: #5E4234;
+    color: #ffffff;
+}
+
+.management-tabs .management-tab-button.active {
     background-color: #B45309;
     color: #ffffff;
     border-color: #B45309;
 }
 
-.customer-action-tabs .customer-action-button:hover {
-    background-color: #5E4234;
-    color: #ffffff;
-}
 
 
 
@@ -158,53 +157,71 @@ body {
 
 
 
-.customer-input {
+
+.form-input {
     background-color: #362821;
     color: #FAF3EB;
     border-color: #5E4234;
 }
 
-.customer-input::placeholder {
+.form-input::placeholder {
     color: #C7B8AC;
 }
 
-.customer-input:focus {
+.form-input:focus {
     background-color: #362821;
     color: #FAF3EB;
     border-color: #B45309;
     box-shadow: none;
 }
 
+.form-input option {
+    background-color: #362821;
+    color: #FAF3EB;
+}
 
 
 
 
 
 
-.customer-save-btn {
+
+
+
+.form-primary-button {
     background-color: #B45309;
     color: #ffffff;
     border-color: #B45309;
 }
 
-.customer-save-btn:hover {
+.form-primary-button:hover {
     background-color: #92400E;
     color: #ffffff;
+    border-color: #92400E;
 }
 
-.customer-clear-btn {
+
+.form-clear-button {
     background-color: #362821;
     color: #FAF3EB;
     border-color: #5E4234;
 }
 
-.customer-delete-btn {
+.form-clear-button:hover {
+    background-color: #5E4234;
+    color: #ffffff;
+    border-color: #5E4234;
+}
+
+
+.form-delete-button {
     background-color: #DC2626;
     color: #ffffff;
     border-color: #DC2626;
 }
 
-.customer-delete-btn:hover {
+.form-delete-button:hover {
     background-color: #B91C1C;
     color: #ffffff;
+    border-color: #B91C1C;
 }

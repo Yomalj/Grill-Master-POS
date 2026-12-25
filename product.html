@@ -15,18 +15,709 @@
 
 </head>
 
-<body class="d-flex flex-column min-vh-100 " id="productsPage">
+<body class="d-flex flex-column min-vh-100" id="productsPage">
 
-    <!--*-------------------------------------------Navbar selection ----------------------------------------------- -->
+
+    <!--*------------------------------------------- NAVBAR SELECTION ----------------------------------------------- -->
+
     <div id="navbarContainer"></div>
-    <!--*-------------------------------------------Navbar selection ----------------------------------------------- -->
+
+    <!--*------------------------------------------- NAVBAR SELECTION ----------------------------------------------- -->
 
 
+    <!--*------------------------------------------- PRODUCT CONTENT ----------------------------------------------- -->
+
+    <div class="container-fluid flex-grow-1 px-2 md:px-8 py-4">
+
+
+        <!-- # ------------------- PRODUCT PAGE HEADING -------------------------------->
+
+        <div class="mb-4">
+
+            <h2 class="fw-bold fg-white mb-1">
+                Products
+            </h2>
+
+            <p class="text-secondary mb-0">
+                Manage product records (Add, Update, Delete, Search)
+            </p>
+
+        </div>
+
+        <!-- ! ------------------- PRODUCT PAGE HEADING -------------------------------->
+
+
+        <!--? ---------------------- PRODUCT FORM AND TABLE -------------------------------->
+
+        <div class="row g-3">
+
+
+            <!-- # ---------------------- PRODUCT FORM AREA -------------------------------->
+
+            <div class="col-12 lg:col-5">
+
+                <div class="card lg:sticky-top border-0 rounded-3 management-panel">
+
+                    <div class="card-body">
+
+
+                        <!-- # PRODUCT ACTION TABS -->
+
+                        <ul class="nav nav-pills nav-fill gap-2 management-tabs mb-4"
+                            id="product-tabs" role="tablist">
+
+
+                            <!-- ADD PRODUCT TAB -->
+
+                            <li class="nav-item" role="presentation">
+
+                                <button class="nav-link management-tab-button active w-100"
+                                    id="add-product-tab"
+                                    data-bs-toggle="tab"
+                                    data-bs-target="#add-product"
+                                    type="button"
+                                    role="tab"
+                                    aria-controls="add-product"
+                                    aria-selected="true">
+
+                                    Add
+
+                                </button>
+
+                            </li>
+
+
+                            <!-- UPDATE PRODUCT TAB -->
+
+                            <li class="nav-item" role="presentation">
+
+                                <button class="nav-link management-tab-button w-100"
+                                    id="update-product-tab"
+                                    data-bs-toggle="tab"
+                                    data-bs-target="#update-product"
+                                    type="button"
+                                    role="tab"
+                                    aria-controls="update-product"
+                                    aria-selected="false">
+
+                                    Update
+
+                                </button>
+
+                            </li>
+
+
+                            <!-- DELETE PRODUCT TAB -->
+
+                            <li class="nav-item" role="presentation">
+
+                                <button class="nav-link management-tab-button w-100"
+                                    id="delete-product-tab"
+                                    data-bs-toggle="tab"
+                                    data-bs-target="#delete-product"
+                                    type="button"
+                                    role="tab"
+                                    aria-controls="delete-product"
+                                    aria-selected="false">
+
+                                    Delete
+
+                                </button>
+
+                            </li>
+
+
+                            <!-- SEARCH PRODUCT TAB -->
+
+                            <li class="nav-item" role="presentation">
+
+                                <button class="nav-link management-tab-button w-100"
+                                    id="search-product-tab"
+                                    data-bs-toggle="tab"
+                                    data-bs-target="#search-product"
+                                    type="button"
+                                    role="tab"
+                                    aria-controls="search-product"
+                                    aria-selected="false">
+
+                                    Search
+
+                                </button>
+
+                            </li>
+
+
+                        </ul>
+
+                        <!-- # PRODUCT ACTION TABS -->
+
+
+                        <!-- # PRODUCT TAB CONTENT -->
+
+                        <div class="tab-content" id="product-tab-content">
+
+
+                            <!-- ! ADD PRODUCT FORM -->
+
+                            <div class="tab-pane fade show active"
+                                id="add-product"
+                                role="tabpanel"
+                                aria-labelledby="add-product-tab"
+                                tabindex="0">
+
+                                <h5 class="fw-bold">Add New Product</h5>
+
+                                <p class="text-secondary small">
+                                    Enter product information to add a new record.
+                                </p>
+
+
+                                <div class="mb-3">
+
+                                    <label class="form-label fw-semibold" for="txtProductId">
+                                        Product ID *
+                                    </label>
+
+                                    <input type="text"
+                                        class="form-control form-input"
+                                        id="txtProductId"
+                                        placeholder="Enter product ID"
+                                        required>
+
+                                </div>
+
+
+                                <div class="mb-3">
+
+                                    <label class="form-label fw-semibold" for="txtProductName">
+                                        Product Name *
+                                    </label>
+
+                                    <input type="text"
+                                        class="form-control form-input"
+                                        id="txtProductName"
+                                        placeholder="Enter product name"
+                                        required>
+
+                                </div>
+
+
+                                <div class="mb-3">
+
+                                    <label class="form-label fw-semibold" for="cmbProductCategory">
+                                        Category *
+                                    </label>
+
+                                    <select class="form-select form-input"
+                                        id="cmbProductCategory"
+                                        required>
+
+                                        <option value="" selected disabled>Select category</option>
+                                        <option value="Burgers">Burgers</option>
+                                        <option value="Fries">Fries</option>
+                                        <option value="Drinks">Drinks</option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <div class="mb-3">
+
+                                    <label class="form-label fw-semibold" for="txtProductPrice">
+                                        Price (Rs.) *
+                                    </label>
+
+                                    <input type="number"
+                                        class="form-control form-input"
+                                        id="txtProductPrice"
+                                        placeholder="Enter product price"
+                                        min="0"
+                                        required>
+
+                                </div>
+
+
+                                <div class="mb-3">
+
+                                    <label class="form-label fw-semibold" for="txtProductStock">
+                                        Stock Quantity *
+                                    </label>
+
+                                    <input type="number"
+                                        class="form-control form-input"
+                                        id="txtProductStock"
+                                        placeholder="Enter available quantity"
+                                        min="0"
+                                        required>
+
+                                </div>
+
+
+                                <div class="d-grid gap-2">
+
+                                    <button type="button" class="btn form-primary-button">
+                                        Add Product
+                                    </button>
+
+                                    <button type="button" class="btn form-clear-button">
+                                        Clear
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <!-- ! ADD PRODUCT FORM -->
+
+
+                            <!-- ! UPDATE PRODUCT FORM -->
+
+                            <div class="tab-pane fade"
+                                id="update-product"
+                                role="tabpanel"
+                                aria-labelledby="update-product-tab"
+                                tabindex="0">
+
+                                <h5 class="fw-bold">Update Product</h5>
+
+                                <p class="text-secondary small">
+                                    Enter the product ID and update its information.
+                                </p>
+
+
+                                <div class="mb-3">
+
+                                    <label class="form-label fw-semibold" for="txtUpdateProductId">
+                                        Product ID *
+                                    </label>
+
+                                    <input type="text"
+                                        class="form-control form-input"
+                                        id="txtUpdateProductId"
+                                        placeholder="Enter product ID"
+                                        required>
+
+                                </div>
+
+
+                                <div class="mb-3">
+
+                                    <label class="form-label fw-semibold" for="txtUpdateProductName">
+                                        Product Name *
+                                    </label>
+
+                                    <input type="text"
+                                        class="form-control form-input"
+                                        id="txtUpdateProductName"
+                                        placeholder="Enter new product name"
+                                        required>
+
+                                </div>
+
+
+                                <div class="mb-3">
+
+                                    <label class="form-label fw-semibold" for="cmbUpdateProductCategory">
+                                        Category *
+                                    </label>
+
+                                    <select class="form-select form-input"
+                                        id="cmbUpdateProductCategory"
+                                        required>
+
+                                        <option value="" selected disabled>Select category</option>
+                                        <option value="Burgers">Burgers</option>
+                                        <option value="Fries">Fries</option>
+                                        <option value="Drinks">Drinks</option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <div class="mb-3">
+
+                                    <label class="form-label fw-semibold" for="txtUpdateProductPrice">
+                                        Price (Rs.) *
+                                    </label>
+
+                                    <input type="number"
+                                        class="form-control form-input"
+                                        id="txtUpdateProductPrice"
+                                        placeholder="Enter new product price"
+                                        min="0"
+                                        required>
+
+                                </div>
+
+
+                                <div class="mb-3">
+
+                                    <label class="form-label fw-semibold" for="txtUpdateProductStock">
+                                        Stock Quantity *
+                                    </label>
+
+                                    <input type="number"
+                                        class="form-control form-input"
+                                        id="txtUpdateProductStock"
+                                        placeholder="Enter new available quantity"
+                                        min="0"
+                                        required>
+
+                                </div>
+
+
+                                <div class="d-grid gap-2">
+
+                                    <button type="button" class="btn form-primary-button">
+                                        Update Product
+                                    </button>
+
+                                    <button type="button" class="btn form-clear-button">
+                                        Clear
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <!-- ! UPDATE PRODUCT FORM -->
+
+
+                            <!-- ! DELETE PRODUCT FORM -->
+
+                            <div class="tab-pane fade"
+                                id="delete-product"
+                                role="tabpanel"
+                                aria-labelledby="delete-product-tab"
+                                tabindex="0">
+
+                                <h5 class="fw-bold">Delete Product</h5>
+
+                                <p class="text-secondary small">
+                                    Enter the product ID to delete a product record.
+                                </p>
+
+
+                                <div class="mb-3">
+
+                                    <label class="form-label fw-semibold" for="txtDeleteProductId">
+                                        Product ID *
+                                    </label>
+
+                                    <input type="text"
+                                        class="form-control form-input"
+                                        id="txtDeleteProductId"
+                                        placeholder="Enter product ID"
+                                        required>
+
+                                </div>
+
+
+                                <div class="d-grid gap-2">
+
+                                    <button type="button" class="btn form-delete-button">
+                                        Delete Product
+                                    </button>
+
+                                    <button type="button" class="btn form-clear-button">
+                                        Clear
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <!-- ! DELETE PRODUCT FORM -->
+
+
+                            <!-- ! SEARCH PRODUCT FORM -->
+
+                            <div class="tab-pane fade"
+                                id="search-product"
+                                role="tabpanel"
+                                aria-labelledby="search-product-tab"
+                                tabindex="0">
+
+                                <h5 class="fw-bold">Search Product</h5>
+
+                                <p class="text-secondary small">
+                                    Find a product using its ID, name or category.
+                                </p>
+
+
+                                <div class="mb-3">
+
+                                    <label class="form-label fw-semibold" for="txtSearchProduct">
+                                        Search Product
+                                    </label>
+
+                                    <input type="text"
+                                        class="form-control form-input"
+                                        id="txtSearchProduct"
+                                        placeholder="Enter ID, product name or category">
+
+                                </div>
+
+
+                                <div class="d-grid gap-2">
+
+                                    <button type="button" class="btn form-primary-button">
+                                        Search Product
+                                    </button>
+
+                                    <button type="button" class="btn form-clear-button">
+                                        Clear
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <!-- ! SEARCH PRODUCT FORM -->
+
+
+                        </div>
+
+                        <!-- # PRODUCT TAB CONTENT -->
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ! ---------------------- PRODUCT FORM AREA -------------------------------->
+
+
+            <!-- # ---------------------- PRODUCT TABLE AREA -------------------------------->
+
+            <div class="col-12 lg:col-7">
+
+                <div class="card h-100 border-0 rounded-3 table-area">
+
+                    <div class="card-body p-3 md:p-4">
+
+
+                        <!-- # PRODUCT TABLE HEADER -->
+
+                        <div class="row align-items-center g-2 mb-3">
+
+                            <div class="col-12">
+
+                                <h5 class="fw-bold fg-white mb-1">
+                                    Product List
+                                </h5>
+
+                                <p class="text-secondary small mb-0">
+                                    All available shop products
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <!-- ! PRODUCT TABLE HEADER -->
+
+
+                        <!-- TODO ---------------------- PRODUCT TABLE -------------------------------->
+
+                        <div class="table-responsive table-container">
+
+                            <table class="table align-middle mb-0 table-content">
+
+
+                                <thead>
+
+                                    <tr>
+
+                                        <th class="table-header">Product ID</th>
+
+                                        <th class="table-header">Product Name</th>
+
+                                        <th class="table-header">Category</th>
+
+                                        <th class="table-header">Price</th>
+
+                                        <th class="table-header">Stock</th>
+
+                                    </tr>
+
+                                </thead>
+
+
+                                <!--! HARD CODED PRODUCT DATA -->
+
+                                <tbody id="tblProduct">
+
+
+                                    <!-- PRODUCT 01 -->
+                                    <tr>
+                                        <td class="table-cell">P-001</td>
+                                        <td class="table-cell">Classic Burger</td>
+                                        <td class="table-cell">Burgers</td>
+                                        <td class="table-cell">Rs. 850.00</td>
+                                        <td class="table-cell">45</td>
+                                    </tr>
+
+
+                                    <!-- PRODUCT 02 -->
+                                    <tr>
+                                        <td class="table-cell-alt">P-002</td>
+                                        <td class="table-cell-alt">Cheese Burger</td>
+                                        <td class="table-cell-alt">Burgers</td>
+                                        <td class="table-cell-alt">Rs. 950.00</td>
+                                        <td class="table-cell-alt">38</td>
+                                    </tr>
+
+
+                                    <!-- PRODUCT 03 -->
+                                    <tr>
+                                        <td class="table-cell">P-003</td>
+                                        <td class="table-cell">Chicken Burger</td>
+                                        <td class="table-cell">Burgers</td>
+                                        <td class="table-cell">Rs. 1,050.00</td>
+                                        <td class="table-cell">30</td>
+                                    </tr>
+
+
+                                    <!-- PRODUCT 04 -->
+                                    <tr>
+                                        <td class="table-cell-alt">P-004</td>
+                                        <td class="table-cell-alt">Double Beef Burger</td>
+                                        <td class="table-cell-alt">Burgers</td>
+                                        <td class="table-cell-alt">Rs. 1,350.00</td>
+                                        <td class="table-cell-alt">22</td>
+                                    </tr>
+
+
+                                    <!-- PRODUCT 05 -->
+                                    <tr>
+                                        <td class="table-cell">P-005</td>
+                                        <td class="table-cell">Spicy Chicken Burger</td>
+                                        <td class="table-cell">Burgers</td>
+                                        <td class="table-cell">Rs. 1,150.00</td>
+                                        <td class="table-cell">26</td>
+                                    </tr>
+
+
+                                    <!-- PRODUCT 06 -->
+                                    <tr>
+                                        <td class="table-cell-alt">P-006</td>
+                                        <td class="table-cell-alt">French Fries</td>
+                                        <td class="table-cell-alt">Fries</td>
+                                        <td class="table-cell-alt">Rs. 450.00</td>
+                                        <td class="table-cell-alt">60</td>
+                                    </tr>
+
+
+                                    <!-- PRODUCT 07 -->
+                                    <tr>
+                                        <td class="table-cell">P-007</td>
+                                        <td class="table-cell">Cheese Fries</td>
+                                        <td class="table-cell">Fries</td>
+                                        <td class="table-cell">Rs. 650.00</td>
+                                        <td class="table-cell">25</td>
+                                    </tr>
+
+
+                                    <!-- PRODUCT 08 -->
+                                    <tr>
+                                        <td class="table-cell-alt">P-008</td>
+                                        <td class="table-cell-alt">Potato Wedges</td>
+                                        <td class="table-cell-alt">Fries</td>
+                                        <td class="table-cell-alt">Rs. 550.00</td>
+                                        <td class="table-cell-alt">32</td>
+                                    </tr>
+
+
+                                    <!-- PRODUCT 09 -->
+                                    <tr>
+                                        <td class="table-cell">P-009</td>
+                                        <td class="table-cell">Coca-Cola</td>
+                                        <td class="table-cell">Drinks</td>
+                                        <td class="table-cell">Rs. 250.00</td>
+                                        <td class="table-cell">80</td>
+                                    </tr>
+
+
+                                    <!-- PRODUCT 10 -->
+                                    <tr>
+                                        <td class="table-cell-alt">P-010</td>
+                                        <td class="table-cell-alt">Sprite</td>
+                                        <td class="table-cell-alt">Drinks</td>
+                                        <td class="table-cell-alt">Rs. 250.00</td>
+                                        <td class="table-cell-alt">72</td>
+                                    </tr>
+
+
+                                    <!-- PRODUCT 11 -->
+                                    <tr>
+                                        <td class="table-cell">P-011</td>
+                                        <td class="table-cell">Iced Coffee</td>
+                                        <td class="table-cell">Drinks</td>
+                                        <td class="table-cell">Rs. 450.00</td>
+                                        <td class="table-cell">20</td>
+                                    </tr>
+
+
+                                    <!-- PRODUCT 12 -->
+                                    <tr>
+                                        <td class="table-cell-alt">P-012</td>
+                                        <td class="table-cell-alt">Chocolate Milkshake</td>
+                                        <td class="table-cell-alt">Drinks</td>
+                                        <td class="table-cell-alt">Rs. 650.00</td>
+                                        <td class="table-cell-alt">14</td>
+                                    </tr>
+
+
+                                </tbody>
+
+                                <!--! HARD CODED PRODUCT DATA -->
+
+
+                            </table>
+
+                        </div>
+
+                        <!-- ! ---------------------- PRODUCT TABLE -------------------------------->
+
+
+                        <div class="mt-3">
+
+                            <small class="text-secondary">
+                                Showing 1 – 12 products
+                            </small>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ! ---------------------- PRODUCT TABLE AREA -------------------------------->
+
+
+        </div>
+
+        <!--? ---------------------- PRODUCT FORM AND TABLE -------------------------------->
+
+
+    </div>
+
+    <!--*------------------------------------------- PRODUCT CONTENT ----------------------------------------------- -->
 
 
     <script src="javascript/script.js"></script>
+
     <script type="module"
         src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 
 </html>
