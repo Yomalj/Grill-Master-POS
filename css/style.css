@@ -1,77 +1,210 @@
-body{
-  background-color: #16100C;
+
+/* =========================================
+   MAIN PAGE
+========================================= */
+
+body {
+    background-color: #16100C;
 }
-.nabar-body{
-  background-color: #211813;
+
+
+
+
+
+
+.nabar-body {
+    background-color: #211813;
 }
+
 .material-symbols-outlined {
-  font-size: 36px;
+    font-size: 36px;
 }
+
 .nav-profile-icon-c {
-  width: 42px;
-  height: 42px;
+    width: 42px;
+    height: 42px;
 }
-
-
 
 .nav-component-active {
-  background-color: #78350F;
+    background-color: #78350F;
 }
-.nav-component:hover{
 
-  background-color: #3d1b07;
+.nav-component:hover {
+    background-color: #3d1b07;
 }
+
+
+
+
+
+
+
 
 .create-order-btn {
-  background-color: #B45309;
-  color: #fff;
+    background-color: #B45309;
+    color: #fff;
 }
 
-.sales-card{
-  background-color: #2B201A;
-}
-
-.recent-orders-area{
-background-color: #2B201A;
-
-}
-.recent-orders-area .view-all-btn{
-background-color: #5e4234;
+.sales-card {
+    background-color: #2B201A;
 }
 
 
 
 
-.table-body{
-  background-color: #221914;
+
+
+
+.table-area,
+.customer-panel {
+    background-color: #2B201A;
 }
-.orders-table-container {
+.customer-panel{
+  top: 10%;
+}
+
+.table-area .view-all-btn {
+    background-color: #5e4234;
+}
+
+
+
+
+
+
+.table-body {
     background-color: #221914;
 }
-.orders-table {
+
+.orders-table-container,
+.table-container {
+    background-color: #221914;
+}
+
+.orders-table,
+.table-content {
     background-color: #221914;
     border-color: #49382F;
 }
-.orders-table-header {
-    background-color: #33261F ;
-    color: #C7B8AC;
-    border-color: #49382F;
-    box-shadow: none;
+
+.orders-table-header,
+.table-header {
+    background-color: #33261F !important;
+    color: #C7B8AC !important;
+    border-color: #49382F !important;
+    box-shadow: none !important;
 }
-.orders-table-cell {
-    background-color: #221914;
+
+.orders-table-cell,
+.table-cell {
+    background-color: #221914 !important;
+    color: #FAF3EB !important;
+    border-color: #49382F !important;
+    box-shadow: none !important;
+}
+
+.table-cell-alt {
+    background-color: #261C17 !important;
+    color: #FAF3EB !important;
+    border-color: #49382F !important;
+    box-shadow: none !important;
+}
+
+
+
+
+
+
+
+
+.quick-action-area {
+    background-color: #2B201A;
+}
+
+.quick-action-area .quick-action {
+    background-color: #362821;
+}
+
+.quick-action-area .quick-action:hover {
+    background-color: #44332A;
+}
+
+
+
+
+
+
+
+.customer-action-button {
+    background-color: #362821;
     color: #FAF3EB;
-    border-color: #49382F;
+    border: 1px solid #49382F;
+}
+
+.customer-action-tabs .customer-action-button.active {
+    background-color: #B45309;
+    color: #ffffff;
+    border-color: #B45309;
+}
+
+.customer-action-tabs .customer-action-button:hover {
+    background-color: #5E4234;
+    color: #ffffff;
+}
+
+
+
+
+
+
+
+.customer-input {
+    background-color: #362821;
+    color: #FAF3EB;
+    border-color: #5E4234;
+}
+
+.customer-input::placeholder {
+    color: #C7B8AC;
+}
+
+.customer-input:focus {
+    background-color: #362821;
+    color: #FAF3EB;
+    border-color: #B45309;
     box-shadow: none;
 }
 
 
-.quick-action-area{
-  background-color: #2B201A;
+
+
+
+
+
+.customer-save-btn {
+    background-color: #B45309;
+    color: #ffffff;
+    border-color: #B45309;
 }
-.quick-action-area .quick-action{
-  background-color: #362821;
-} 
-.quick-action-area .quick-action:hover{
-  background-color: #44332A;
+
+.customer-save-btn:hover {
+    background-color: #92400E;
+    color: #ffffff;
+}
+
+.customer-clear-btn {
+    background-color: #362821;
+    color: #FAF3EB;
+    border-color: #5E4234;
+}
+
+.customer-delete-btn {
+    background-color: #DC2626;
+    color: #ffffff;
+    border-color: #DC2626;
+}
+
+.customer-delete-btn:hover {
+    background-color: #B91C1C;
+    color: #ffffff;
 }

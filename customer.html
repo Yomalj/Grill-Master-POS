@@ -15,18 +15,643 @@
 
 </head>
 
-<body class="d-flex flex-column min-vh-100 " id="customersPage">
+<body class="d-flex flex-column min-vh-100" id="customersPage">
 
-    <!--*-------------------------------------------Navbar selection ----------------------------------------------- -->
+
+    <!--*------------------------------------------- NAVBAR SELECTION ----------------------------------------------- -->
     <div id="navbarContainer"></div>
-    <!--*-------------------------------------------Navbar selection ----------------------------------------------- -->
+    <!--*------------------------------------------- NAVBAR SELECTION ----------------------------------------------- -->
 
 
+    <!--*------------------------------------------- CUSTOMER CONTENT ----------------------------------------------- -->
+
+    <div class="container-fluid flex-grow-1 px-2 md:px-8 py-4">
+
+
+        <!-- # ------------------- CUSTOMER PAGE HEADING -------------------------------->
+
+        <div class="mb-4">
+
+            <h2 class="fw-bold fg-white mb-1">
+                Customers
+            </h2>
+
+            <p class="text-secondary mb-0">
+                Manage customer records (Add, Update, Delete, Search)
+            </p>
+
+        </div>
+
+        <!-- ! ------------------- CUSTOMER PAGE HEADING -------------------------------->
+
+
+        <!--? ---------------------- CUSTOMER FORM AND TABLE -------------------------------->
+
+        <div class="row g-3">
+
+
+            <!-- # ---------------------- CUSTOMER FORM AREA -------------------------------->
+
+
+          
+            <div class="col-12 lg:col-5">
+
+                <div class="card lg:sticky-top  border-0 rounded-3 customer-panel">
+
+                    <div class="card-body">
+
+                        <!-- # CUSTOMER ACTION TABS -->
+                        <ul class="nav nav-pills nav-fill gap-2 customer-action-tabs mb-4" id="customer-tabs"
+                            role="tablist">
+
+                            
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link customer-action-button active w-100" id="add-customer-tab"
+                                    data-bs-toggle="tab" data-bs-target="#add-customer" type="button" role="tab"
+                                    aria-controls="add-customer" aria-selected="true">
+                                    Add
+                                </button>
+                            </li>
+
+                            
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link customer-action-button w-100" id="update-customer-tab"
+                                    data-bs-toggle="tab" data-bs-target="#update-customer" type="button" role="tab"
+                                    aria-controls="update-customer" aria-selected="false">
+                                    Update
+                                </button>
+                            </li>
+
+                            
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link customer-action-button w-100" id="delete-customer-tab"
+                                    data-bs-toggle="tab" data-bs-target="#delete-customer" type="button" role="tab"
+                                    aria-controls="delete-customer" aria-selected="false">
+                                    Delete
+                                </button>
+                            </li>
+
+                         
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link customer-action-button w-100" id="search-customer-tab"
+                                    data-bs-toggle="tab" data-bs-target="#search-customer" type="button" role="tab"
+                                    aria-controls="search-customer" aria-selected="false">
+                                    Search
+                                </button>
+                            </li>
+
+                        </ul>
+                        <!-- # CUSTOMER ACTION TABS -->
+
+
+                        <!-- # CUSTOMER TAB CONTENT -->
+                        <div class="tab-content" id="customer-tab-content">
+
+
+                            <!-- ! ADD CUSTOMER FORM -->
+                            <div class="tab-pane fade show active" id="add-customer" role="tabpanel"
+                                aria-labelledby="add-customer-tab" tabindex="0">
+
+                                <h5 class="fw-bold">Add New Customer</h5>
+
+                                <p class="text-secondary small">
+                                    Enter customer information to add a new record.
+                                </p>
+
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold">Customer ID</label>
+                                    <input type="text" class="form-control customer-input" id="txtCustomerId"
+                                        placeholder="Enter customer ID">
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold">Name *</label>
+                                    <input type="text" class="form-control customer-input" id="txtCustomerName"
+                                        placeholder="Enter customer name">
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold">Phone *</label>
+                                    <input type="text" class="form-control customer-input" id="txtCustomerPhone"
+                                        placeholder="Enter phone number">
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold">Email</label>
+                                    <input type="email" class="form-control customer-input" id="txtCustomerEmail"
+                                        placeholder="Enter email address">
+                                </div>
+
+                                <div class="d-grid gap-2">
+                                    <button type="button" class="btn customer-save-btn">
+                                        Add Customer
+                                    </button>
+
+                                    <button type="button" class="btn customer-clear-btn">
+                                        Clear
+                                    </button>
+                                </div>
+
+                            </div>
+                            <!-- ! ADD CUSTOMER FORM -->
+
+
+                            <!-- ! UPDATE CUSTOMER FORM -->
+                            <div class="tab-pane fade" id="update-customer" role="tabpanel"
+                                aria-labelledby="update-customer-tab" tabindex="0">
+
+                                <h5 class="fw-bold">Update Customer</h5>
+
+                                <p class="text-secondary small">
+                                    Enter the customer ID and update their information.
+                                </p>
+
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold">Customer ID *</label>
+                                    <input type="text" class="form-control customer-input" id="txtUpdateId"
+                                        placeholder="Enter customer ID">
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold">Name *</label>
+                                    <input type="text" class="form-control customer-input" id="txtUpdateName"
+                                        placeholder="Enter new name">
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold">Phone *</label>
+                                    <input type="text" class="form-control customer-input" id="txtUpdatePhone"
+                                        placeholder="Enter new phone">
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold">Email</label>
+                                    <input type="email" class="form-control customer-input" id="txtUpdateEmail"
+                                        placeholder="Enter new email">
+                                </div>
+
+                                <div class="d-grid gap-2">
+                                    <button type="button" class="btn customer-save-btn">
+                                        Update Customer
+                                    </button>
+
+                                    <button type="button" class="btn customer-clear-btn">
+                                        Clear
+                                    </button>
+                                </div>
+
+                            </div>
+                            <!-- ! UPDATE CUSTOMER FORM -->
+
+
+                            <!-- ! DELETE CUSTOMER FORM -->
+                            <div class="tab-pane fade" id="delete-customer" role="tabpanel"
+                                aria-labelledby="delete-customer-tab" tabindex="0">
+
+                                <h5 class="fw-bold">Delete Customer</h5>
+
+                                <p class="text-secondary small">
+                                    Enter the customer ID to delete a customer record.
+                                </p>
+
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold">Customer ID *</label>
+                                    <input type="text" class="form-control customer-input" id="txtDeleteId"
+                                        placeholder="Enter customer ID">
+                                </div>
+
+                                <div class="d-grid gap-2">
+                                    <button type="button" class="btn customer-delete-btn">
+                                        Delete Customer
+                                    </button>
+
+                                    <button type="button" class="btn customer-clear-btn">
+                                        Clear
+                                    </button>
+                                </div>
+
+                            </div>
+                            <!-- ! DELETE CUSTOMER FORM -->
+
+
+                            <!-- ! SEARCH CUSTOMER FORM -->
+                            <div class="tab-pane fade" id="search-customer" role="tabpanel"
+                                aria-labelledby="search-customer-tab" tabindex="0">
+
+                                <h5 class="fw-bold">Search Customer</h5>
+
+                                <p class="text-secondary small">
+                                    Find a customer using their ID, name or phone number.
+                                </p>
+
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold">Search Customer</label>
+                                    <input type="text" class="form-control customer-input" id="txtSearchCustomer"
+                                        placeholder="Enter ID, name or phone number">
+                                </div>
+
+                                <div class="d-grid gap-2">
+                                    <button type="button" class="btn customer-save-btn">
+                                        Search Customer
+                                    </button>
+
+                                    <button type="button" class="btn customer-clear-btn">
+                                        Clear
+                                    </button>
+                                </div>
+
+                            </div>
+                            <!-- ! SEARCH CUSTOMER FORM -->
+
+
+                        </div>
+                        <!-- # CUSTOMER TAB CONTENT -->
+
+                    </div>
+
+                </div>
+
+            </div>
+           
+
+
+            <!-- ! ---------------------- CUSTOMER FORM AREA -------------------------------->
+
+
+            <!-- # ---------------------- CUSTOMER TABLE AREA -------------------------------->
+
+            <div class="col-12 lg:col-7">
+
+                <div class="card h-100 border-0 rounded-3 table-area">
+
+                    <div class="card-body p-3 md:p-4">
+
+
+                        <!-- TODO ---------------------- CUSTOMER TABLE HEADER -------------------------------->
+
+                        <div class="row align-items-center g-2 mb-3">
+
+                            <div class="col-12">
+
+                                <h5 class="fw-bold fg-white mb-1">
+                                    Customer List
+                                </h5>
+
+                                <p class="text-secondary small mb-0">
+                                    All registered customers
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <!-- ! ---------------------- CUSTOMER TABLE HEADER -------------------------------->
+
+
+                        <!-- TODO ---------------------- CUSTOMER TABLE -------------------------------->
+
+                        <div class="table-responsive table-container">
+
+                            <table class="table align-middle mb-0 table-content">
+
+
+                                <thead>
+
+                                    <tr>
+
+                                        <th class="table-header">Customer ID</th>
+
+                                        <th class="table-header">Name</th>
+
+                                        <th class="table-header">Phone</th>
+
+                                        <th class="table-header">Email</th>
+
+                                    </tr>
+
+                                </thead>
+
+
+                                <!--! HARD CODED CUSTOMER DATA -->
+
+                                <tbody id="tblCustomer">
+
+
+                                  
+                                    <tr>
+                                        <td class="table-cell">C-001</td>
+                                        <td class="table-cell">Kamal Perera</td>
+                                        <td class="table-cell">077 458 9210</td>
+                                        <td class="table-cell">kamal@gmail.com</td>
+                                    </tr>
+
+
+                                   
+                                    <tr>
+                                        <td class="table-cell-alt">C-002</td>
+                                        <td class="table-cell-alt">Nuwan Silva</td>
+                                        <td class="table-cell-alt">071 235 6678</td>
+                                        <td class="table-cell-alt">nuwan@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell">C-003</td>
+                                        <td class="table-cell">Kasun Fernando</td>
+                                        <td class="table-cell">076 987 3345</td>
+                                        <td class="table-cell">kasun@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell-alt">C-004</td>
+                                        <td class="table-cell-alt">Amila Perera</td>
+                                        <td class="table-cell-alt">075 661 2233</td>
+                                        <td class="table-cell-alt">amila@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell">C-005</td>
+                                        <td class="table-cell">Tharushi Silva</td>
+                                        <td class="table-cell">077 772 1199</td>
+                                        <td class="table-cell">tharushi@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell-alt">C-006</td>
+                                        <td class="table-cell-alt">Dinesh Kumara</td>
+                                        <td class="table-cell-alt">071 456 7821</td>
+                                        <td class="table-cell-alt">dinesh@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell">C-007</td>
+                                        <td class="table-cell">Sanduni Fernando</td>
+                                        <td class="table-cell">076 345 8921</td>
+                                        <td class="table-cell">sanduni@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell-alt">C-008</td>
+                                        <td class="table-cell-alt">Ravindu Silva</td>
+                                        <td class="table-cell-alt">075 234 6789</td>
+                                        <td class="table-cell-alt">ravindu@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell">C-009</td>
+                                        <td class="table-cell">Tharindu Perera</td>
+                                        <td class="table-cell">077 345 6789</td>
+                                        <td class="table-cell">tharindu@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell-alt">C-010</td>
+                                        <td class="table-cell-alt">Nadeesha Silva</td>
+                                        <td class="table-cell-alt">071 678 2345</td>
+                                        <td class="table-cell-alt">nadeesha@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell">C-011</td>
+                                        <td class="table-cell">Chamara Kumara</td>
+                                        <td class="table-cell">076 789 1234</td>
+                                        <td class="table-cell">chamara@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell-alt">C-012</td>
+                                        <td class="table-cell-alt">Ishara Fernando</td>
+                                        <td class="table-cell-alt">075 678 9123</td>
+                                        <td class="table-cell-alt">ishara@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell">C-013</td>
+                                        <td class="table-cell">Kasuni Perera</td>
+                                        <td class="table-cell">077 234 5678</td>
+                                        <td class="table-cell">kasuni@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell-alt">C-014</td>
+                                        <td class="table-cell-alt">Prasad Silva</td>
+                                        <td class="table-cell-alt">071 345 6789</td>
+                                        <td class="table-cell-alt">prasad@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell">C-015</td>
+                                        <td class="table-cell">Hasini Kumari</td>
+                                        <td class="table-cell">076 234 8912</td>
+                                        <td class="table-cell">hasini@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell-alt">C-016</td>
+                                        <td class="table-cell-alt">Ashan Perera</td>
+                                        <td class="table-cell-alt">075 345 6781</td>
+                                        <td class="table-cell-alt">ashan@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell">C-017</td>
+                                        <td class="table-cell">Dilani Silva</td>
+                                        <td class="table-cell">077 678 1234</td>
+                                        <td class="table-cell">dilani@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell-alt">C-018</td>
+                                        <td class="table-cell-alt">Ramesh Fernando</td>
+                                        <td class="table-cell-alt">071 789 2345</td>
+                                        <td class="table-cell-alt">ramesh@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell">C-019</td>
+                                        <td class="table-cell">Sachini Perera</td>
+                                        <td class="table-cell">076 123 4567</td>
+                                        <td class="table-cell">sachini@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell-alt">C-020</td>
+                                        <td class="table-cell-alt">Gihan Kumara</td>
+                                        <td class="table-cell-alt">075 456 7891</td>
+                                        <td class="table-cell-alt">gihan@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell">C-021</td>
+                                        <td class="table-cell">Malsha Fernando</td>
+                                        <td class="table-cell">077 891 2345</td>
+                                        <td class="table-cell">malsha@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell-alt">C-022</td>
+                                        <td class="table-cell-alt">Sahan Silva</td>
+                                        <td class="table-cell-alt">071 234 9876</td>
+                                        <td class="table-cell-alt">sahan@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell">C-023</td>
+                                        <td class="table-cell">Thilini Perera</td>
+                                        <td class="table-cell">076 456 1239</td>
+                                        <td class="table-cell">thilini@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell-alt">C-024</td>
+                                        <td class="table-cell-alt">Nimal Kumara</td>
+                                        <td class="table-cell-alt">075 789 1236</td>
+                                        <td class="table-cell-alt">nimal@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell">C-025</td>
+                                        <td class="table-cell">Piumi Silva</td>
+                                        <td class="table-cell">077 123 9876</td>
+                                        <td class="table-cell">piumi@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell-alt">C-026</td>
+                                        <td class="table-cell-alt">Isuru Fernando</td>
+                                        <td class="table-cell-alt">071 567 8912</td>
+                                        <td class="table-cell-alt">isuru@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell">C-027</td>
+                                        <td class="table-cell">Dinuka Perera</td>
+                                        <td class="table-cell">076 891 2345</td>
+                                        <td class="table-cell">dinuka@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell-alt">C-028</td>
+                                        <td class="table-cell-alt">Shalini Silva</td>
+                                        <td class="table-cell-alt">075 123 4568</td>
+                                        <td class="table-cell-alt">shalini@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell">C-029</td>
+                                        <td class="table-cell">Harsha Kumara</td>
+                                        <td class="table-cell">077 456 1238</td>
+                                        <td class="table-cell">harsha@gmail.com</td>
+                                    </tr>
+
+
+                                    
+                                    <tr>
+                                        <td class="table-cell-alt">C-030</td>
+                                        <td class="table-cell-alt">Nethmi Fernando</td>
+                                        <td class="table-cell-alt">071 892 3456</td>
+                                        <td class="table-cell-alt">nethmi@gmail.com</td>
+                                    </tr>
+
+
+                                </tbody>
+
+                                <!--! HARD CODED CUSTOMER DATA -->
+
+
+                            </table>
+
+                        </div>
+
+                        <!-- ! ---------------------- CUSTOMER TABLE -------------------------------->
+
+
+                        <div class="mt-3">
+
+                            <small class="text-secondary">
+                                Showing 1 – 30 customers
+                            </small>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ! ---------------------- CUSTOMER TABLE AREA -------------------------------->
+
+
+        </div>
+
+        <!--? ---------------------- CUSTOMER FORM AND TABLE -------------------------------->
+
+
+    </div>
+
+    <!--*------------------------------------------- CUSTOMER CONTENT ----------------------------------------------- -->
 
 
     <script src="javascript/script.js"></script>
+
     <script type="module"
         src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 
 </html>
