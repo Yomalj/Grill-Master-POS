@@ -145,9 +145,10 @@ body {
 }
 
 .management-tabs .management-tab-button.active {
-    background-color: #B45309;
+    /* background-color: #B45309; */
+    background-color: #78350F;
     color: #ffffff;
-    border-color: #B45309;
+    /* border-color: #B45309; */
 }
 
 
