@@ -49,7 +49,10 @@ body {
 
 
 
+.management-panel{
+top: 5%;
 
+}
 
 .management-panel,
 .table-area {

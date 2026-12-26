@@ -63,22 +63,16 @@
 
                         <!-- # PRODUCT ACTION TABS -->
 
-                        <ul class="nav nav-tabs nav-fill gap-2 management-tabs mb-4"
-                            id="product-tabs" role="tablist">
+                        <ul class="nav nav-tabs nav-fill gap-2 management-tabs mb-4" id="product-tabs" role="tablist">
 
 
                             <!-- ADD PRODUCT TAB -->
 
                             <li class="nav-item" role="presentation">
 
-                                <button class="nav-link management-tab-button active w-100"
-                                    id="add-product-tab"
-                                    data-bs-toggle="tab"
-                                    data-bs-target="#add-product"
-                                    type="button"
-                                    role="tab"
-                                    aria-controls="add-product"
-                                    aria-selected="true">
+                                <button class="nav-link management-tab-button active w-100" id="add-product-tab"
+                                    data-bs-toggle="tab" data-bs-target="#add-product" type="button" role="tab"
+                                    aria-controls="add-product" aria-selected="true">
 
                                     Add
 
@@ -91,14 +85,9 @@
 
                             <li class="nav-item" role="presentation">
 
-                                <button class="nav-link management-tab-button w-100"
-                                    id="update-product-tab"
-                                    data-bs-toggle="tab"
-                                    data-bs-target="#update-product"
-                                    type="button"
-                                    role="tab"
-                                    aria-controls="update-product"
-                                    aria-selected="false">
+                                <button class="nav-link management-tab-button w-100" id="update-product-tab"
+                                    data-bs-toggle="tab" data-bs-target="#update-product" type="button" role="tab"
+                                    aria-controls="update-product" aria-selected="false">
 
                                     Update
 
@@ -111,14 +100,9 @@
 
                             <li class="nav-item" role="presentation">
 
-                                <button class="nav-link management-tab-button w-100"
-                                    id="delete-product-tab"
-                                    data-bs-toggle="tab"
-                                    data-bs-target="#delete-product"
-                                    type="button"
-                                    role="tab"
-                                    aria-controls="delete-product"
-                                    aria-selected="false">
+                                <button class="nav-link management-tab-button w-100" id="delete-product-tab"
+                                    data-bs-toggle="tab" data-bs-target="#delete-product" type="button" role="tab"
+                                    aria-controls="delete-product" aria-selected="false">
 
                                     Delete
 
@@ -131,14 +115,9 @@
 
                             <li class="nav-item" role="presentation">
 
-                                <button class="nav-link management-tab-button w-100"
-                                    id="search-product-tab"
-                                    data-bs-toggle="tab"
-                                    data-bs-target="#search-product"
-                                    type="button"
-                                    role="tab"
-                                    aria-controls="search-product"
-                                    aria-selected="false">
+                                <button class="nav-link management-tab-button w-100" id="search-product-tab"
+                                    data-bs-toggle="tab" data-bs-target="#search-product" type="button" role="tab"
+                                    aria-controls="search-product" aria-selected="false">
 
                                     Search
 
@@ -159,11 +138,8 @@
 
                             <!-- ! ADD PRODUCT FORM -->
 
-                            <div class="tab-pane fade show active"
-                                id="add-product"
-                                role="tabpanel"
-                                aria-labelledby="add-product-tab"
-                                tabindex="0">
+                            <div class="tab-pane fade show active" id="add-product" role="tabpanel"
+                                aria-labelledby="add-product-tab" tabindex="0">
 
                                 <h5 class="fw-bold">Add New Product</h5>
 
@@ -178,11 +154,8 @@
                                         Product ID *
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtProductId"
-                                        placeholder="Enter product ID"
-                                        required>
+                                    <input type="text" class="form-control form-input" id="txtProductId"
+                                        placeholder="Enter product ID" required>
 
                                 </div>
 
@@ -193,11 +166,8 @@
                                         Product Name *
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtProductName"
-                                        placeholder="Enter product name"
-                                        required>
+                                    <input type="text" class="form-control form-input" id="txtProductName"
+                                        placeholder="Enter product name" required>
 
                                 </div>
 
@@ -208,9 +178,7 @@
                                         Category *
                                     </label>
 
-                                    <select class="form-select form-input"
-                                        id="cmbProductCategory"
-                                        required>
+                                    <select class="form-select form-input" id="cmbProductCategory" required>
 
                                         <option value="" selected disabled>Select category</option>
                                         <option value="Burgers">Burgers</option>
@@ -228,12 +196,8 @@
                                         Price (Rs.) *
                                     </label>
 
-                                    <input type="number"
-                                        class="form-control form-input"
-                                        id="txtProductPrice"
-                                        placeholder="Enter product price"
-                                        min="0"
-                                        required>
+                                    <input type="number" class="form-control form-input" id="txtProductPrice"
+                                        placeholder="Enter product price" min="0" required>
 
                                 </div>
 
@@ -244,12 +208,8 @@
                                         Stock Quantity *
                                     </label>
 
-                                    <input type="number"
-                                        class="form-control form-input"
-                                        id="txtProductStock"
-                                        placeholder="Enter available quantity"
-                                        min="0"
-                                        required>
+                                    <input type="number" class="form-control form-input" id="txtProductStock"
+                                        placeholder="Enter available quantity" min="0" required>
 
                                 </div>
 
@@ -273,32 +233,43 @@
 
                             <!-- ! UPDATE PRODUCT FORM -->
 
-                            <div class="tab-pane fade"
-                                id="update-product"
-                                role="tabpanel"
-                                aria-labelledby="update-product-tab"
-                                tabindex="0">
+                            <div class="tab-pane fade" id="update-product" role="tabpanel"
+                                aria-labelledby="update-product-tab" tabindex="0">
 
                                 <h5 class="fw-bold">Update Product</h5>
 
                                 <p class="text-secondary small">
-                                    Enter the product ID and update its information.
+                                    Enter the product ID and search for the product to update its information.
                                 </p>
 
 
-                                <div class="mb-3">
+                                <!-- # PRODUCT ID AND SEARCH BUTTON -->
 
-                                    <label class="form-label fw-semibold" for="txtUpdateProductId">
-                                        Product ID *
-                                    </label>
+                                <div class="row g-2 align-items-end mb-3">
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtUpdateProductId"
-                                        placeholder="Enter product ID"
-                                        required>
+                                    <div class="col-12 md:col-9">
+
+                                        <label class="form-label fw-semibold" for="txtUpdateProductId">
+                                            Product ID *
+                                        </label>
+
+                                        <input type="text" class="form-control form-input" id="txtUpdateProductId"
+                                            placeholder="Enter product ID">
+
+                                    </div>
+
+
+                                    <div class="col-12 md:col-3">
+
+                                        <button type="button" class="btn form-primary-button w-100">
+                                            Search
+                                        </button>
+
+                                    </div>
 
                                 </div>
+
+                                <!-- ! PRODUCT ID AND SEARCH BUTTON -->
 
 
                                 <div class="mb-3">
@@ -307,11 +278,8 @@
                                         Product Name *
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtUpdateProductName"
-                                        placeholder="Enter new product name"
-                                        required>
+                                    <input type="text" class="form-control form-input" id="txtUpdateProductName"
+                                        placeholder="Enter new product name">
 
                                 </div>
 
@@ -322,9 +290,7 @@
                                         Category *
                                     </label>
 
-                                    <select class="form-select form-input"
-                                        id="cmbUpdateProductCategory"
-                                        required>
+                                    <select class="form-select form-input" id="cmbUpdateProductCategory">
 
                                         <option value="" selected disabled>Select category</option>
                                         <option value="Burgers">Burgers</option>
@@ -342,12 +308,8 @@
                                         Price (Rs.) *
                                     </label>
 
-                                    <input type="number"
-                                        class="form-control form-input"
-                                        id="txtUpdateProductPrice"
-                                        placeholder="Enter new product price"
-                                        min="0"
-                                        required>
+                                    <input type="number" class="form-control form-input" id="txtUpdateProductPrice"
+                                        placeholder="Enter new product price" min="0">
 
                                 </div>
 
@@ -358,12 +320,8 @@
                                         Stock Quantity *
                                     </label>
 
-                                    <input type="number"
-                                        class="form-control form-input"
-                                        id="txtUpdateProductStock"
-                                        placeholder="Enter new available quantity"
-                                        min="0"
-                                        required>
+                                    <input type="number" class="form-control form-input" id="txtUpdateProductStock"
+                                        placeholder="Enter new available quantity" min="0">
 
                                 </div>
 
@@ -387,11 +345,8 @@
 
                             <!-- ! DELETE PRODUCT FORM -->
 
-                            <div class="tab-pane fade"
-                                id="delete-product"
-                                role="tabpanel"
-                                aria-labelledby="delete-product-tab"
-                                tabindex="0">
+                            <div class="tab-pane fade" id="delete-product" role="tabpanel"
+                                aria-labelledby="delete-product-tab" tabindex="0">
 
                                 <h5 class="fw-bold">Delete Product</h5>
 
@@ -406,11 +361,8 @@
                                         Product ID *
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtDeleteProductId"
-                                        placeholder="Enter product ID"
-                                        required>
+                                    <input type="text" class="form-control form-input" id="txtDeleteProductId"
+                                        placeholder="Enter product ID" required>
 
                                 </div>
 
@@ -434,11 +386,8 @@
 
                             <!-- ! SEARCH PRODUCT FORM -->
 
-                            <div class="tab-pane fade"
-                                id="search-product"
-                                role="tabpanel"
-                                aria-labelledby="search-product-tab"
-                                tabindex="0">
+                            <div class="tab-pane fade" id="search-product" role="tabpanel"
+                                aria-labelledby="search-product-tab" tabindex="0">
 
                                 <h5 class="fw-bold">Search Product</h5>
 
@@ -453,9 +402,7 @@
                                         Search Product
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtSearchProduct"
+                                    <input type="text" class="form-control form-input" id="txtSearchProduct"
                                         placeholder="Enter ID, product name or category">
 
                                 </div>

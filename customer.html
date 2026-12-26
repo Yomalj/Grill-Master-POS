@@ -63,22 +63,16 @@
 
                         <!-- # CUSTOMER ACTION TABS -->
 
-                        <ul class="nav nav-tabs nav-fill gap-2 management-tabs mb-4"
-                            id="customer-tabs" role="tablist">
+                        <ul class="nav nav-tabs nav-fill gap-2 management-tabs mb-4" id="customer-tabs" role="tablist">
 
 
                             <!-- ADD CUSTOMER TAB -->
 
                             <li class="nav-item" role="presentation">
 
-                                <button class="nav-link management-tab-button active w-100"
-                                    id="add-customer-tab"
-                                    data-bs-toggle="tab"
-                                    data-bs-target="#add-customer"
-                                    type="button"
-                                    role="tab"
-                                    aria-controls="add-customer"
-                                    aria-selected="true">
+                                <button class="nav-link management-tab-button active w-100" id="add-customer-tab"
+                                    data-bs-toggle="tab" data-bs-target="#add-customer" type="button" role="tab"
+                                    aria-controls="add-customer" aria-selected="true">
 
                                     Add
 
@@ -91,14 +85,9 @@
 
                             <li class="nav-item" role="presentation">
 
-                                <button class="nav-link management-tab-button w-100"
-                                    id="update-customer-tab"
-                                    data-bs-toggle="tab"
-                                    data-bs-target="#update-customer"
-                                    type="button"
-                                    role="tab"
-                                    aria-controls="update-customer"
-                                    aria-selected="false">
+                                <button class="nav-link management-tab-button w-100" id="update-customer-tab"
+                                    data-bs-toggle="tab" data-bs-target="#update-customer" type="button" role="tab"
+                                    aria-controls="update-customer" aria-selected="false">
 
                                     Update
 
@@ -111,14 +100,9 @@
 
                             <li class="nav-item" role="presentation">
 
-                                <button class="nav-link management-tab-button w-100"
-                                    id="delete-customer-tab"
-                                    data-bs-toggle="tab"
-                                    data-bs-target="#delete-customer"
-                                    type="button"
-                                    role="tab"
-                                    aria-controls="delete-customer"
-                                    aria-selected="false">
+                                <button class="nav-link management-tab-button w-100" id="delete-customer-tab"
+                                    data-bs-toggle="tab" data-bs-target="#delete-customer" type="button" role="tab"
+                                    aria-controls="delete-customer" aria-selected="false">
 
                                     Delete
 
@@ -131,14 +115,9 @@
 
                             <li class="nav-item" role="presentation">
 
-                                <button class="nav-link management-tab-button w-100"
-                                    id="search-customer-tab"
-                                    data-bs-toggle="tab"
-                                    data-bs-target="#search-customer"
-                                    type="button"
-                                    role="tab"
-                                    aria-controls="search-customer"
-                                    aria-selected="false">
+                                <button class="nav-link management-tab-button w-100" id="search-customer-tab"
+                                    data-bs-toggle="tab" data-bs-target="#search-customer" type="button" role="tab"
+                                    aria-controls="search-customer" aria-selected="false">
 
                                     Search
 
@@ -159,11 +138,8 @@
 
                             <!-- ! ADD CUSTOMER FORM -->
 
-                            <div class="tab-pane fade show active"
-                                id="add-customer"
-                                role="tabpanel"
-                                aria-labelledby="add-customer-tab"
-                                tabindex="0">
+                            <div class="tab-pane fade show active" id="add-customer" role="tabpanel"
+                                aria-labelledby="add-customer-tab" tabindex="0">
 
                                 <h5 class="fw-bold">Add New Customer</h5>
 
@@ -178,9 +154,7 @@
                                         Customer ID
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtCustomerId"
+                                    <input type="text" class="form-control form-input" id="txtCustomerId"
                                         placeholder="Enter customer ID">
 
                                 </div>
@@ -192,9 +166,7 @@
                                         Name *
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtCustomerName"
+                                    <input type="text" class="form-control form-input" id="txtCustomerName"
                                         placeholder="Enter customer name">
 
                                 </div>
@@ -206,9 +178,7 @@
                                         Phone *
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtCustomerPhone"
+                                    <input type="text" class="form-control form-input" id="txtCustomerPhone"
                                         placeholder="Enter phone number">
 
                                 </div>
@@ -220,9 +190,7 @@
                                         Email
                                     </label>
 
-                                    <input type="email"
-                                        class="form-control form-input"
-                                        id="txtCustomerEmail"
+                                    <input type="email" class="form-control form-input" id="txtCustomerEmail"
                                         placeholder="Enter email address">
 
                                 </div>
@@ -247,31 +215,43 @@
 
                             <!-- ! UPDATE CUSTOMER FORM -->
 
-                            <div class="tab-pane fade"
-                                id="update-customer"
-                                role="tabpanel"
-                                aria-labelledby="update-customer-tab"
-                                tabindex="0">
+                            <div class="tab-pane fade" id="update-customer" role="tabpanel"
+                                aria-labelledby="update-customer-tab" tabindex="0">
 
                                 <h5 class="fw-bold">Update Customer</h5>
 
                                 <p class="text-secondary small">
-                                    Enter the customer ID and update their information.
+                                    Enter the customer ID and search for the customer to update their information.
                                 </p>
 
 
-                                <div class="mb-3">
+                                <!-- # CUSTOMER ID AND SEARCH BUTTON -->
 
-                                    <label class="form-label fw-semibold" for="txtUpdateId">
-                                        Customer ID *
-                                    </label>
+                                <div class="row g-2 align-items-end mb-3">
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtUpdateId"
-                                        placeholder="Enter customer ID">
+                                    <div class="col-12 md:col-9">
+
+                                        <label class="form-label fw-semibold" for="txtUpdateId">
+                                            Customer ID *
+                                        </label>
+
+                                        <input type="text" class="form-control form-input" id="txtUpdateId"
+                                            placeholder="Enter customer ID">
+
+                                    </div>
+
+
+                                    <div class="col-12 md:col-3">
+
+                                        <button type="button" class="btn form-primary-button w-100">
+                                            Search
+                                        </button>
+
+                                    </div>
 
                                 </div>
+
+                                <!-- ! CUSTOMER ID AND SEARCH BUTTON -->
 
 
                                 <div class="mb-3">
@@ -280,9 +260,7 @@
                                         Name *
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtUpdateName"
+                                    <input type="text" class="form-control form-input" id="txtUpdateName"
                                         placeholder="Enter new name">
 
                                 </div>
@@ -294,9 +272,7 @@
                                         Phone *
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtUpdatePhone"
+                                    <input type="text" class="form-control form-input" id="txtUpdatePhone"
                                         placeholder="Enter new phone">
 
                                 </div>
@@ -308,9 +284,7 @@
                                         Email
                                     </label>
 
-                                    <input type="email"
-                                        class="form-control form-input"
-                                        id="txtUpdateEmail"
+                                    <input type="email" class="form-control form-input" id="txtUpdateEmail"
                                         placeholder="Enter new email">
 
                                 </div>
@@ -335,11 +309,8 @@
 
                             <!-- ! DELETE CUSTOMER FORM -->
 
-                            <div class="tab-pane fade"
-                                id="delete-customer"
-                                role="tabpanel"
-                                aria-labelledby="delete-customer-tab"
-                                tabindex="0">
+                            <div class="tab-pane fade" id="delete-customer" role="tabpanel"
+                                aria-labelledby="delete-customer-tab" tabindex="0">
 
                                 <h5 class="fw-bold">Delete Customer</h5>
 
@@ -354,9 +325,7 @@
                                         Customer ID *
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtDeleteId"
+                                    <input type="text" class="form-control form-input" id="txtDeleteId"
                                         placeholder="Enter customer ID">
 
                                 </div>
@@ -381,11 +350,8 @@
 
                             <!-- ! SEARCH CUSTOMER FORM -->
 
-                            <div class="tab-pane fade"
-                                id="search-customer"
-                                role="tabpanel"
-                                aria-labelledby="search-customer-tab"
-                                tabindex="0">
+                            <div class="tab-pane fade" id="search-customer" role="tabpanel"
+                                aria-labelledby="search-customer-tab" tabindex="0">
 
                                 <h5 class="fw-bold">Search Customer</h5>
 
@@ -400,9 +366,7 @@
                                         Search Customer
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtSearchCustomer"
+                                    <input type="text" class="form-control form-input" id="txtSearchCustomer"
                                         placeholder="Enter ID, name or phone number">
 
                                 </div>

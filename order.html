@@ -63,22 +63,16 @@
 
                         <!-- # ORDER ACTION TABS -->
 
-                        <ul class="nav nav-tabs nav-fill gap-2 management-tabs mb-4"
-                            id="order-tabs" role="tablist">
+                        <ul class="nav nav-tabs nav-fill gap-2 management-tabs mb-4" id="order-tabs" role="tablist">
 
 
 
 
                             <li class="nav-item" role="presentation">
 
-                                <button class="nav-link management-tab-button active w-100"
-                                    id="add-order-tab"
-                                    data-bs-toggle="tab"
-                                    data-bs-target="#add-order"
-                                    type="button"
-                                    role="tab"
-                                    aria-controls="add-order"
-                                    aria-selected="true">
+                                <button class="nav-link management-tab-button active w-100" id="add-order-tab"
+                                    data-bs-toggle="tab" data-bs-target="#add-order" type="button" role="tab"
+                                    aria-controls="add-order" aria-selected="true">
 
                                     Add
 
@@ -87,18 +81,13 @@
                             </li>
 
 
- 
+
 
                             <li class="nav-item" role="presentation">
 
-                                <button class="nav-link management-tab-button w-100"
-                                    id="update-order-tab"
-                                    data-bs-toggle="tab"
-                                    data-bs-target="#update-order"
-                                    type="button"
-                                    role="tab"
-                                    aria-controls="update-order"
-                                    aria-selected="false">
+                                <button class="nav-link management-tab-button w-100" id="update-order-tab"
+                                    data-bs-toggle="tab" data-bs-target="#update-order" type="button" role="tab"
+                                    aria-controls="update-order" aria-selected="false">
 
                                     Update
 
@@ -111,14 +100,9 @@
 
                             <li class="nav-item" role="presentation">
 
-                                <button class="nav-link management-tab-button w-100"
-                                    id="delete-order-tab"
-                                    data-bs-toggle="tab"
-                                    data-bs-target="#delete-order"
-                                    type="button"
-                                    role="tab"
-                                    aria-controls="delete-order"
-                                    aria-selected="false">
+                                <button class="nav-link management-tab-button w-100" id="delete-order-tab"
+                                    data-bs-toggle="tab" data-bs-target="#delete-order" type="button" role="tab"
+                                    aria-controls="delete-order" aria-selected="false">
 
                                     Delete
 
@@ -131,14 +115,9 @@
 
                             <li class="nav-item" role="presentation">
 
-                                <button class="nav-link management-tab-button w-100"
-                                    id="search-order-tab"
-                                    data-bs-toggle="tab"
-                                    data-bs-target="#search-order"
-                                    type="button"
-                                    role="tab"
-                                    aria-controls="search-order"
-                                    aria-selected="false">
+                                <button class="nav-link management-tab-button w-100" id="search-order-tab"
+                                    data-bs-toggle="tab" data-bs-target="#search-order" type="button" role="tab"
+                                    aria-controls="search-order" aria-selected="false">
 
                                     Search
 
@@ -159,11 +138,8 @@
 
                             <!-- ! ADD ORDER FORM -->
 
-                            <div class="tab-pane fade show active"
-                                id="add-order"
-                                role="tabpanel"
-                                aria-labelledby="add-order-tab"
-                                tabindex="0">
+                            <div class="tab-pane fade show active" id="add-order" role="tabpanel"
+                                aria-labelledby="add-order-tab" tabindex="0">
 
                                 <h5 class="fw-bold">Add New Order</h5>
 
@@ -178,9 +154,7 @@
                                         Order ID *
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtOrderId"
+                                    <input type="text" class="form-control form-input" id="txtOrderId"
                                         placeholder="Enter order ID (e.g. O-001)">
 
                                 </div>
@@ -192,9 +166,7 @@
                                         Customer ID *
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtOrderCustomerId"
+                                    <input type="text" class="form-control form-input" id="txtOrderCustomerId"
                                         placeholder="Enter customer ID (e.g. C-001)">
 
                                 </div>
@@ -206,9 +178,7 @@
                                         Product ID *
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtOrderProductId"
+                                    <input type="text" class="form-control form-input" id="txtOrderProductId"
                                         placeholder="Enter product ID (e.g. P-001)">
 
                                 </div>
@@ -220,11 +190,8 @@
                                         Quantity *
                                     </label>
 
-                                    <input type="number"
-                                        class="form-control form-input"
-                                        id="txtOrderQuantity"
-                                        placeholder="Enter quantity"
-                                        min="1">
+                                    <input type="number" class="form-control form-input" id="txtOrderQuantity"
+                                        placeholder="Enter quantity" min="1">
 
                                 </div>
 
@@ -235,9 +202,7 @@
                                         Order Date *
                                     </label>
 
-                                    <input type="date"
-                                        class="form-control form-input"
-                                        id="txtOrderDate">
+                                    <input type="date" class="form-control form-input" id="txtOrderDate">
 
                                 </div>
 
@@ -248,11 +213,8 @@
                                         Total Amount (Rs.) *
                                     </label>
 
-                                    <input type="number"
-                                        class="form-control form-input"
-                                        id="txtOrderTotal"
-                                        placeholder="Enter total amount"
-                                        min="0">
+                                    <input type="number" class="form-control form-input" id="txtOrderTotal"
+                                        placeholder="Enter total amount" min="0">
 
                                 </div>
 
@@ -318,31 +280,43 @@
 
                             <!-- ! UPDATE ORDER FORM -->
 
-                            <div class="tab-pane fade"
-                                id="update-order"
-                                role="tabpanel"
-                                aria-labelledby="update-order-tab"
-                                tabindex="0">
+                            <div class="tab-pane fade" id="update-order" role="tabpanel"
+                                aria-labelledby="update-order-tab" tabindex="0">
 
                                 <h5 class="fw-bold">Update Order</h5>
 
                                 <p class="text-secondary small">
-                                    Enter the order ID and update its information.
+                                    Enter the order ID and search for the order to update its information.
                                 </p>
 
 
-                                <div class="mb-3">
+                                <!-- # ORDER ID AND SEARCH BUTTON -->
 
-                                    <label class="form-label fw-semibold" for="txtUpdateOrderId">
-                                        Order ID *
-                                    </label>
+                                <div class="row g-2 align-items-end mb-3">
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtUpdateOrderId"
-                                        placeholder="Enter order ID">
+                                    <div class="col-12 md:col-9">
+
+                                        <label class="form-label fw-semibold" for="txtUpdateOrderId">
+                                            Order ID *
+                                        </label>
+
+                                        <input type="text" class="form-control form-input" id="txtUpdateOrderId"
+                                            placeholder="Enter order ID">
+
+                                    </div>
+
+
+                                    <div class="col-12 md:col-3">
+
+                                        <button type="button" class="btn form-primary-button w-100">
+                                            Search
+                                        </button>
+
+                                    </div>
 
                                 </div>
+
+                                <!-- ! ORDER ID AND SEARCH BUTTON -->
 
 
                                 <div class="mb-3">
@@ -351,9 +325,7 @@
                                         Customer ID *
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtUpdateOrderCustomerId"
+                                    <input type="text" class="form-control form-input" id="txtUpdateOrderCustomerId"
                                         placeholder="Enter customer ID">
 
                                 </div>
@@ -365,9 +337,7 @@
                                         Product ID *
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtUpdateOrderProductId"
+                                    <input type="text" class="form-control form-input" id="txtUpdateOrderProductId"
                                         placeholder="Enter product ID">
 
                                 </div>
@@ -379,11 +349,8 @@
                                         Quantity *
                                     </label>
 
-                                    <input type="number"
-                                        class="form-control form-input"
-                                        id="txtUpdateOrderQuantity"
-                                        placeholder="Enter quantity"
-                                        min="1">
+                                    <input type="number" class="form-control form-input" id="txtUpdateOrderQuantity"
+                                        placeholder="Enter quantity" min="1">
 
                                 </div>
 
@@ -394,9 +361,7 @@
                                         Order Date *
                                     </label>
 
-                                    <input type="date"
-                                        class="form-control form-input"
-                                        id="txtUpdateOrderDate">
+                                    <input type="date" class="form-control form-input" id="txtUpdateOrderDate">
 
                                 </div>
 
@@ -407,11 +372,8 @@
                                         Total Amount (Rs.) *
                                     </label>
 
-                                    <input type="number"
-                                        class="form-control form-input"
-                                        id="txtUpdateOrderTotal"
-                                        placeholder="Enter total amount"
-                                        min="0">
+                                    <input type="number" class="form-control form-input" id="txtUpdateOrderTotal"
+                                        placeholder="Enter total amount" min="0">
 
                                 </div>
 
@@ -425,9 +387,7 @@
                                     <select class="form-select form-input" id="cmbUpdateOrderPayment">
 
                                         <option value="" selected disabled>Select payment method</option>
-
                                         <option value="Cash">Cash</option>
-
                                         <option value="Card">Card</option>
 
                                     </select>
@@ -444,13 +404,9 @@
                                     <select class="form-select form-input" id="cmbUpdateOrderStatus">
 
                                         <option value="" selected disabled>Select order status</option>
-
                                         <option value="Pending">Pending</option>
-
                                         <option value="Preparing">Preparing</option>
-
                                         <option value="Completed">Completed</option>
-
                                         <option value="Cancelled">Cancelled</option>
 
                                     </select>
@@ -477,11 +433,8 @@
 
                             <!-- ! DELETE ORDER FORM -->
 
-                            <div class="tab-pane fade"
-                                id="delete-order"
-                                role="tabpanel"
-                                aria-labelledby="delete-order-tab"
-                                tabindex="0">
+                            <div class="tab-pane fade" id="delete-order" role="tabpanel"
+                                aria-labelledby="delete-order-tab" tabindex="0">
 
                                 <h5 class="fw-bold">Delete Order</h5>
 
@@ -496,9 +449,7 @@
                                         Order ID *
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtDeleteOrderId"
+                                    <input type="text" class="form-control form-input" id="txtDeleteOrderId"
                                         placeholder="Enter order ID">
 
                                 </div>
@@ -523,11 +474,8 @@
 
                             <!-- ! SEARCH ORDER FORM -->
 
-                            <div class="tab-pane fade"
-                                id="search-order"
-                                role="tabpanel"
-                                aria-labelledby="search-order-tab"
-                                tabindex="0">
+                            <div class="tab-pane fade" id="search-order" role="tabpanel"
+                                aria-labelledby="search-order-tab" tabindex="0">
 
                                 <h5 class="fw-bold">Search Order</h5>
 
@@ -542,9 +490,7 @@
                                         Search Order
                                     </label>
 
-                                    <input type="text"
-                                        class="form-control form-input"
-                                        id="txtSearchOrder"
+                                    <input type="text" class="form-control form-input" id="txtSearchOrder"
                                         placeholder="Enter order ID or customer ID">
 
                                 </div>
@@ -648,6 +594,162 @@
                                 <tbody id="tblOrder">
 
 
+                                    <!-- ORDER 01 -->
+
+                                    <tr>
+
+                                        <td class="table-cell text-nowrap">O-001</td>
+
+                                        <td class="table-cell text-nowrap">C-003</td>
+
+                                        <td class="table-cell text-nowrap">P-001</td>
+
+                                        <td class="table-cell">1</td>
+
+                                        <td class="table-cell text-nowrap">850.00</td>
+
+                                        <td class="table-cell">Cash</td>
+
+                                        <td class="table-cell text-nowrap">2026-12-24</td>
+
+                                        <td class="table-cell">
+                                            <span class="badge rounded-pill bg-success fg-white">Completed</span>
+                                        </td>
+
+                                    </tr>
+
+
+                                    <!-- ORDER 02 -->
+                                    <!-- ORDER 01 -->
+
+                                    <tr>
+
+                                        <td class="table-cell text-nowrap">O-001</td>
+
+                                        <td class="table-cell text-nowrap">C-003</td>
+
+                                        <td class="table-cell text-nowrap">P-001</td>
+
+                                        <td class="table-cell">1</td>
+
+                                        <td class="table-cell text-nowrap">850.00</td>
+
+                                        <td class="table-cell">Cash</td>
+
+                                        <td class="table-cell text-nowrap">2026-12-24</td>
+
+                                        <td class="table-cell">
+                                            <span class="badge rounded-pill bg-success fg-white">Completed</span>
+                                        </td>
+
+                                    </tr>
+
+
+                                    <!-- ORDER 02 -->
+                                    <!-- ORDER 01 -->
+
+                                    <tr>
+
+                                        <td class="table-cell text-nowrap">O-001</td>
+
+                                        <td class="table-cell text-nowrap">C-003</td>
+
+                                        <td class="table-cell text-nowrap">P-001</td>
+
+                                        <td class="table-cell">1</td>
+
+                                        <td class="table-cell text-nowrap">850.00</td>
+
+                                        <td class="table-cell">Cash</td>
+
+                                        <td class="table-cell text-nowrap">2026-12-24</td>
+
+                                        <td class="table-cell">
+                                            <span class="badge rounded-pill bg-success fg-white">Completed</span>
+                                        </td>
+
+                                    </tr>
+
+
+                                    <!-- ORDER 02 -->
+                                    <!-- ORDER 01 -->
+
+                                    <tr>
+
+                                        <td class="table-cell text-nowrap">O-001</td>
+
+                                        <td class="table-cell text-nowrap">C-003</td>
+
+                                        <td class="table-cell text-nowrap">P-001</td>
+
+                                        <td class="table-cell">1</td>
+
+                                        <td class="table-cell text-nowrap">850.00</td>
+
+                                        <td class="table-cell">Cash</td>
+
+                                        <td class="table-cell text-nowrap">2026-12-24</td>
+
+                                        <td class="table-cell">
+                                            <span class="badge rounded-pill bg-success fg-white">Completed</span>
+                                        </td>
+
+                                    </tr>
+
+
+                                    <!-- ORDER 02 -->
+                                    <!-- ORDER 01 -->
+
+                                    <tr>
+
+                                        <td class="table-cell text-nowrap">O-001</td>
+
+                                        <td class="table-cell text-nowrap">C-003</td>
+
+                                        <td class="table-cell text-nowrap">P-001</td>
+
+                                        <td class="table-cell">1</td>
+
+                                        <td class="table-cell text-nowrap">850.00</td>
+
+                                        <td class="table-cell">Cash</td>
+
+                                        <td class="table-cell text-nowrap">2026-12-24</td>
+
+                                        <td class="table-cell">
+                                            <span class="badge rounded-pill bg-success fg-white">Completed</span>
+                                        </td>
+
+                                    </tr>
+
+
+                                    <!-- ORDER 02 -->
+                                    <!-- ORDER 01 -->
+
+                                    <tr>
+
+                                        <td class="table-cell text-nowrap">O-001</td>
+
+                                        <td class="table-cell text-nowrap">C-003</td>
+
+                                        <td class="table-cell text-nowrap">P-001</td>
+
+                                        <td class="table-cell">1</td>
+
+                                        <td class="table-cell text-nowrap">850.00</td>
+
+                                        <td class="table-cell">Cash</td>
+
+                                        <td class="table-cell text-nowrap">2026-12-24</td>
+
+                                        <td class="table-cell">
+                                            <span class="badge rounded-pill bg-success fg-white">Completed</span>
+                                        </td>
+
+                                    </tr>
+
+
+                                    <!-- ORDER 02 -->
                                     <!-- ORDER 01 -->
 
                                     <tr>
